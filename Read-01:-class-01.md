@@ -1,0 +1,2 @@
+So it just seems like node wrappers are a way of adding module information to a function to go above global scope, it saves variable information to the module rather than the global scope. 
+TDD really allows you to have to think about what you need to do before you actually start writing your javascript. it makes debugging easier because it allows you to see your errors immediately. 
