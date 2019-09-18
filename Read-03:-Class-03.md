@@ -1,0 +1,1 @@
+Mocking seems like a very interesting concept. from my understanding, you can take a function and 'mock' and change those dependencies into controllable objects. To watch a method call but not change any of its things, you would want to use Spy.
