@@ -1,0 +1,4 @@
+- SQL database are primarily called as Relational Database and NoSQL is non relational.
+- SQL databases are table based and noSQL databases are document based, key-vaue pairs, graph databases of wide column stores.
+- SQL have predefined schema and noSQL databases have dynamic schema for unstructured data.
+- SQL are vertically scalable and noSql is horizontally scalable.
