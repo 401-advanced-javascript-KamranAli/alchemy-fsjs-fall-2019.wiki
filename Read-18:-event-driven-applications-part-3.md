@@ -1,0 +1,1 @@
+so the way i view socket.io is, it seems like what would give us the ability to make "chat" rooms, by being able to join and leave that room for that purpose. The namespace seems to be the name of the room itself, so its the piece of the puzzle that allows you to enter and leave a room.
